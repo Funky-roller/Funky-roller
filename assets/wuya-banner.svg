@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Davis Zhang — WUYA</title><desc id="desc">Language, computation and creation</desc>
+<rect width="1200" height="340" rx="12" fill="#111113"/>
+<path d="M48 50H1152M48 290H1152" stroke="#414145" stroke-width="1"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="52" y="34" fill="#B8B8BE" font-size="13" letter-spacing="4">WUYA / PERSONAL SPACE</text>
+<text x="52" y="107" fill="#A5A5AC" font-size="15" letter-spacing="4">LANGUAGE / COMPUTATION / CREATION</text>
+<text x="48" y="188" fill="#F5F3EB" font-size="76" font-weight="700" letter-spacing="-3">Davis Zhang.</text>
+<rect x="52" y="211" width="54" height="5" fill="#6262FF"/>
+<text x="52" y="252" fill="#D1D1D6" font-size="23">Exploring language through data and code.</text>
+<text x="52" y="320" fill="#B8B8BE" font-size="13" letter-spacing="2">LEARNING WITHOUT BOUNDARIES</text>
+<text x="1148" y="320" fill="#B8B8BE" font-size="13" text-anchor="end" letter-spacing="2">01 / PROFILE</text>
+</g>
+<g transform="translate(1033 170)">
+<circle r="78" fill="#F5F3EB"/>
+<path d="M0 -78 A78 78 0 0 1 0 78 A39 39 0 0 1 0 0 A39 39 0 0 0 0 -78" fill="#111113"/>
+<circle cy="-39" r="10" fill="#111113"/>
+<circle cy="39" r="10" fill="#F5F3EB"/>
+<circle r="78" fill="none" stroke="#F5F3EB" stroke-width="1.4"/>
+</g>
+</svg>
